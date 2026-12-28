@@ -11,6 +11,8 @@ LNCT Bhopal · Class of 2027
   <a href="https://leetcode.com/u/manish9608mk/"><img src="assets/profile-leetcode.svg" alt="LeetCode" height="38"></a>
   &nbsp;
   <a href="https://github.com/manish9608mk?tab=repositories"><img src="assets/profile-github.svg" alt="GitHub repositories" height="38"></a>
+  &nbsp;
+  <a href="https://x.com/manish9608mk"><img src="assets/profile-x.svg" alt="Manish Kumar on X" height="38"></a>
 </p>
 
 ## What I’m building
