@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I’m Manish Kumar 👋
 
-<!--
-**manish9608mk/manish9608mk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Python backends and study how to make them secure. I’m a Computer Science student specializing in IoT and Cybersecurity at LNCT Bhopal, graduating in 2027.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/manish9608mk/) · [LeetCode](https://leetcode.com/u/manish9608mk/) · [GitHub repositories](https://github.com/manish9608mk?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m building
+
+### [MurphAI](https://github.com/manish9608mk/MurphAI) · Local jobs and verified work history
+
+How can a worker show a new customer what they’ve done before? In MurphAI, customers can post jobs, assign work and confirm completion. Workers can build a public track record from those jobs.
+
+- **Backend** — I use FastAPI, SQLAlchemy and PostgreSQL to track each job from posting to completion.
+- **Access control** — The API checks who’s signed in and whether they’re allowed to change a job.
+- **Machine learning** — I’m experimenting with scikit-learn models trained on synthetic data to estimate how well a worker and a job might match.
+
+[Explore the job API](https://github.com/manish9608mk/MurphAI/blob/HEAD/backend/app/api/jobs.py) · [See how predictions work](https://github.com/manish9608mk/MurphAI/blob/HEAD/backend/app/services/ml_service.py)
+
+## My Python notebooks and practice
+
+| Repository | What you’ll find |
+| --- | --- |
+| [DSA-MPython](https://github.com/manish9608mk/DSA-MPython) | Python solutions, problem-solving patterns and notes on time and space complexity. |
+| [MPython](https://github.com/manish9608mk/MPython) | Hands-on exercises covering Python fundamentals, databases, REST APIs and FastAPI. |
+
+## What I’m learning next
+
+I’m working on deploying Python services with Docker and AWS, automating tests with CI/CD, and improving API security. I’ve also been selected for **Cyber Gurukul 2027**, a five-month cybersecurity training program.
