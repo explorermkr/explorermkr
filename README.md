@@ -5,7 +5,13 @@ I build Python backends and study how to make them secure.
 **B.Tech. in Computer Science & Engineering (Internet of Things and Cyber Security including Blockchain Technology)**  
 LNCT Bhopal · Class of 2027
 
-[LinkedIn](https://www.linkedin.com/in/manish9608mk/) · [LeetCode](https://leetcode.com/u/manish9608mk/) · [GitHub repositories](https://github.com/manish9608mk?tab=repositories)
+<p>
+  <a href="https://www.linkedin.com/in/manish9608mk/"><img src="assets/profile-linkedin.svg" alt="LinkedIn" height="38"></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/manish9608mk/"><img src="assets/profile-leetcode.svg" alt="LeetCode" height="38"></a>
+  &nbsp;
+  <a href="https://github.com/manish9608mk?tab=repositories"><img src="assets/profile-github.svg" alt="GitHub repositories" height="38"></a>
+</p>
 
 ## What I’m building
 
