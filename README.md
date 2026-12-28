@@ -1,6 +1,9 @@
 # Hi, I’m Manish Kumar 👋
 
-I build Python backends and study how to make them secure. I’m a Computer Science student specializing in IoT and Cybersecurity at LNCT Bhopal, graduating in 2027.
+I build Python backends and study how to make them secure.
+
+**B.Tech. in Computer Science & Engineering (Internet of Things and Cyber Security including Blockchain Technology)**  
+LNCT Bhopal · Class of 2027
 
 [LinkedIn](https://www.linkedin.com/in/manish9608mk/) · [LeetCode](https://leetcode.com/u/manish9608mk/) · [GitHub repositories](https://github.com/manish9608mk?tab=repositories)
 
