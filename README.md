@@ -14,7 +14,7 @@ LNCT Bhopal · Class of 2027
   &nbsp;
   <a href="https://x.com/explorermkr"><img src="assets/profile-x.svg" alt="X" height="38"></a>
   &nbsp;
-  <a href="https://www.instagram.com/_explorermk/">Instagram</a>
+  <a href="https://www.instagram.com/_explorermk/"><img src="assets/profile-instagram.svg" alt="Instagram" height="38"></a>
 </p>
 
 ## What I’m building
